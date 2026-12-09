@@ -33,7 +33,10 @@
     var css = '.mp-overlay{position:fixed;inset:0;background:rgba(2,6,16,.82);z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px}'
       + '.mp-modal{background:#040912;border:1px solid #22d3ee;border-radius:16px;max-width:480px;width:100%;padding:26px;color:#e6f4ff;position:relative}'
       + '.mp-slidein{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#040912;border-top:1px solid #22d3ee;padding:18px 16px 20px;color:#e6f4ff}'
-      + '.mp-slidein-in{max-width:640px;margin:0 auto}'
+      + '.mp-slidein-in{max-width:640px;margin:0 auto;display:flex;gap:14px;align-items:flex-end}'
+      + '.mp-slidein-text{flex:1;min-width:0}'
+      + '.mp-character{display:block;width:138px;flex:none;margin-bottom:-6px}'
+      + '@media (max-width:520px){.mp-character{width:104px}}'
       + '.mp-close{position:absolute;top:10px;right:14px;background:none;border:0;color:#8fb8cc;font-size:22px;cursor:pointer;padding:6px}'
       + '.mp-slidein .mp-close{top:6px}'
       + '.mp-modal h3,.mp-slidein h3{margin:0 0 8px;font-size:20px;line-height:1.3}'
@@ -86,10 +89,10 @@
     var bar = document.createElement('div');
     bar.className = 'mp-slidein';
     bar.innerHTML = '<div class="mp-slidein-in"><button class="mp-close" type="button" aria-label="Close">x</button>'
-      + '<h3>Get the starter PDF: 10 jobs to try first</h3>'
+      + '<div class="mp-slidein-text"><h3>Get the starter PDF: 10 jobs to try first</h3>'
       + '<p>Join the free weekly letter and get the PDF as a gift.</p>'
       + formHtml('bd-email-slide')
-      + '</div>';
+      + '</div><img class="mp-character" src="/muse-waving.png" alt="Muse character waving"></div>';
     document.body.appendChild(bar);
     attachRedirect(bar.querySelector('form'));
     bar.querySelector('.mp-close').addEventListener('click', function () { bar.remove(); });
