@@ -111,7 +111,7 @@ EXCLUDED_IDS = {
 }
 
 # Homepage hash routes that scroll to an in-page element instead of a view.
-SPECIAL_HASHES = {"ban-tracker", "weekly-letter"}
+SPECIAL_HASHES = {"weekly-letter"}
 
 # Guides <h2> heading text -> anchor id (the page's h2s have no ids today).
 GUIDE_HEADING_IDS = {
@@ -175,7 +175,6 @@ HOMEPAGE_MANAGED = [
     # it in place instead of adding a duplicate.
     ("event", None, "#/news"),
     ("href", "Weekly Letter, one field test a week, free", "#weekly-letter"),
-    ("href", "Ban Tracker, AI law and platform changes", "#ban-tracker"),
 ]
 
 
@@ -529,8 +528,8 @@ def build_homepage(root, text, n_prompts, event_title, page_paths, notes):
     entries = deduped
     added = []
     updated = []
-    # Managed entries: the live event (retitled in place when it changes),
-    # the Weekly Letter and the Ban Tracker.
+    # Managed entries: the live event (retitled in place when it changes)
+    # and the Weekly Letter.
     for kind, title, href in HOMEPAGE_MANAGED:
         if kind == "event":
             if not event_title:
