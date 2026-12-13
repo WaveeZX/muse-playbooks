@@ -170,10 +170,7 @@ GUIDES_EXTRAS = [
 # Homepage entries this script manages (appended if absent, updated in
 # place if present). Titles contain no em dashes.
 HOMEPAGE_MANAGED = [
-    # (match_key, title, href) -- match_key "event" matches the live-event
-    # entry by href + "live event" in the title, so a new event retitles
-    # it in place instead of adding a duplicate.
-    ("event", None, "#/news"),
+    # (match_key, title, href)
     ("href", "Weekly Letter, one field test a week, free", "#weekly-letter"),
 ]
 
