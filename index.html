@@ -27,12 +27,12 @@
 :root{
   --bg:#070b13; --bg2:#0a101c; --surface:#0f1726; --surface2:#162032; --line:#23344d;
   --text:#edf3ff; --muted:#9db0c8; --faint:#6e829e;
-  --accent:#22d3ee; --accent2:#ff9a3c; --accent-ink:#03141d;
+  --accent:#22d3ee; --accent2:#67e8f9; --accent-ink:#03141d;
   --danger:#ff6b6b; --radius:18px; --radius-sm:12px;
   --font-display:"Archivo",system-ui,sans-serif; --font-body:"Inter",system-ui,sans-serif; --font-mono:"IBM Plex Mono",ui-monospace,monospace;
 }
 :root[data-theme="dark"]{color-scheme:dark}
-:root[data-theme="light"]{color-scheme:light; --bg:#f3f6fb; --bg2:#e8eef6; --surface:#ffffff; --surface2:#eef3f9; --line:#d3dfec; --text:#0d1624; --muted:#475a72; --faint:#667b96; --accent:#0284c7; --accent2:#c25e00; --accent-ink:#ffffff; }
+:root[data-theme="light"]{color-scheme:light; --bg:#f3f6fb; --bg2:#e8eef6; --surface:#ffffff; --surface2:#eef3f9; --line:#d3dfec; --text:#0d1624; --muted:#475a72; --faint:#667b96; --accent:#0284c7; --accent2:#0e7490; --accent-ink:#ffffff; }
 /* Dark subscribe panels keep light text in both themes */#weekly-letter,#quick-wins-letter{color:#e6f4ff}#weekly-letter h2,#quick-wins-letter h2{color:#edf3ff}#weekly-letter p,#quick-wins-letter p,#weekly-letter label,#quick-wins-letter label{color:#c9d8ea}#weekly-letter .small,#quick-wins-letter .small{color:#8fb8cc}#weekly-letter a,#quick-wins-letter a{color:#22d3ee}
 *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.6;overflow-x:hidden}
 a{color:inherit} button{font:inherit;cursor:pointer}
@@ -162,7 +162,7 @@ td:first-child{font-weight:700}
 .kv{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;font-size:14.5px;margin:12px 0}
 .kv dt{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent2);padding-top:3px}
 .kv dd{margin:0;color:var(--muted)}
-.btn.orange{background:var(--accent2);border-color:var(--accent2);color:#1a0e00}
+.btn.accent2{background:var(--accent2);border-color:var(--accent2);color:#1a0e00}
 .ext-note{font-size:13px;color:var(--faint)}
 @media(max-width:640px){.kv{grid-template-columns:1fr}.kv dd{margin-bottom:8px}}
 .filters{display:flex;gap:9px;flex-wrap:wrap;margin:24px 0 4px}
