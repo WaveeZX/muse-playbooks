@@ -20,6 +20,7 @@
 - [Tasks](https://museplaybooks.com/#tasks): copyable prompts by category, with a boundary and a QC check on each one.
 - [Skills Library](https://museplaybooks.com/#skills): 7 reusable skills that save setup work on repeat jobs.
 - [Hustles and Money](https://museplaybooks.com/#hustles): compare hustles by expected dollars, time to first dollar, and hours per week. If a lane misses its kill rule, stop.
+- [How to make money with Muse AI](https://museplaybooks.com/make-money-with-muse-ai/): six lanes compared by startup cost, time to first dollar, typical pay, effort, and kill rule. Honest ranges, no income promise.
 - [Crons and Dashboards](https://museplaybooks.com/#crons): one tracker per lane, one pinned dashboard, a scheduled job that reconciles it.
 - [Money Ops](https://museplaybooks.com/#money-ops): keep one ledger per business, log payments the day they happen, hold a tax set-aside.
 
