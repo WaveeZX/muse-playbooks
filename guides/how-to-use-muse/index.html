@@ -98,6 +98,15 @@ nav.main a.da-nav-sub{background:var(--accent);color:var(--accent-ink);font-weig
  body{padding-bottom:76px}
 }
 </style>
+<style id="dec21-nav-fix">
+/* Dec 21 nav fix: effort lines and PAID badge stay inside the pill, one Subscribe on desktop, anchored sections clear the sticky nav. */
+.avatar-effort{left:3px!important}
+.avatar-paid{bottom:2px!important}
+@media(min-width:861px){nav.main a.da-nav-sub{display:none!important}}
+section[id],main.view,h2[id],h3[id]{scroll-margin-top:112px!important}
+.view{padding-top:36px}
+@media(max-width:860px){section[id],main.view,h2[id],h3[id]{scroll-margin-top:150px!important}.view{padding-top:40px}}
+</style>
 </head>
 <body>
 <style>
@@ -146,6 +155,7 @@ kbd,.kbd{font-family:var(--font-mono);font-size:11px;color:var(--muted);border:1
 <p>Muse connects to your email, calendar, files, and apps you allow, then does tasks for you, like drafting a reply, building a list, checking a price, or preparing a brief. You give it a job, a finish line, and a limit. It does the work, you check it against the original source, then you use it or fix it.</p>
 <h2 id="guide-where-available">Where Muse is available</h2>
 <p>Muse is now available in 50 countries plus Hong Kong. The EU opened on Dec 7, 2026, Dec 10 added South Korea, Taiwan, Hong Kong, New Zealand, the Gulf states, Norway, Iceland, and Liechtenstein, India joined on Dec 15, 2026 on iOS and WhatsApp with Android coming soon, and Israel joined on Dec 17, 2026 in Hebrew. Meta does not publish one official country list, so check your own app store if your country is not named here. Availability checked Dec 21, 2026.</p><p>New places to reach Muse: voice chats in Apple CarPlay from Dec 7, 2026, and Muse inside Messenger and Facebook chats from Dec 9, 2026. The Muse Charm pocket device went on sale in the US on Dec 1, 2026 for $299. Rollout timing can vary by region and account, so update the app and look for Muse in your chat list.</p><p>One setting to check this week: Interests, added Dec 18, 2026, can share a summary of your interests and shopping preferences from your Muse chats with Facebook and Instagram. It is on by default for new users with other Meta profiles, existing users choose to enable it, and Meta says it will not personalize ads before March 31, 2027. Open Settings, then Connectors, to read the summary, edit it, or disconnect it. Source: <a href="https://muse.ai/blog/muse-interests-connector" target="_blank" rel="noopener">Meta, Muse blog, December 18, 2026</a>.</p>
+<h3>FAQ: what does the Interests connector share?</h3><p>It shares a summary of your interests and shopping preferences, not your full chats. New users with other Meta profiles get it on by default; existing users choose to enable it. Meta says it will not personalize ads before March 31, 2027. Two checks: open Settings, then Connectors, and read the summary; then edit anything wrong, or disconnect it.</p>
 <h2 id="guide-five-steps">How to use Muse AI, 5 steps</h2>
 <ol class="steps">
 <li>Pick one real job. Not a test. A job with a finish line you can see, like 'draft a reply to this email' or 'make a list of what is due tomorrow'.</li>

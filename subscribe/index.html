@@ -84,6 +84,15 @@ nav.main a.da-nav-sub{background:var(--accent);color:var(--accent-ink);font-weig
  body{padding-bottom:76px}
 }
 </style>
+<style id="dec21-nav-fix">
+/* Dec 21 nav fix: effort lines and PAID badge stay inside the pill, one Subscribe on desktop, anchored sections clear the sticky nav. */
+.avatar-effort{left:3px!important}
+.avatar-paid{bottom:2px!important}
+@media(min-width:861px){nav.main a.da-nav-sub{display:none!important}}
+section[id],main.view,h2[id],h3[id]{scroll-margin-top:112px!important}
+.view{padding-top:36px}
+@media(max-width:860px){section[id],main.view,h2[id],h3[id]{scroll-margin-top:150px!important}.view{padding-top:40px}}
+</style>
 </head>
 <body>
 <style>
@@ -124,12 +133,13 @@ kbd,.kbd{font-family:var(--font-mono);font-size:11px;color:var(--muted);border:1
 <div class="wrap">
 <p class="kicker">The weekly letter</p>
 <h1>One money lane a week, tested live with Muse. The prompt that works, in 2 minutes.</h1>
-<p class="lede">One real money lane a week, tested live with Muse AI. Each letter gives you the exact prompt that worked, what it made, what failed, and the workaround, in a two minute read you can run the same day.</p>
+<p class="lede">One real money lane a week, tested live with Muse AI. Each letter gives you the exact prompt that worked, what it made, what failed, and the workaround, in a two minute read you can run the same day. Each issue is labeled by lane and links to Start this lane, so you can run that lane from its first step.</p>
 <div class="card"><h2 style="margin-top:0">What subscribers get</h2>
 <ul>
 <li><b>The exact prompt that worked</b> this week, copy-paste ready.</li>
 <li><b>What it made, what failed, and the workaround</b>, with real numbers from the field test.</li>
-<li><b>First notice</b> when something changes or breaks, plus the starter PDF with 10 jobs to try first.</li>
+<li><b>Lane updates, tips, and the latest</b> for that issue's lane, labeled at the top, with a Start this lane link.</li>
+<li><b>First notice</b> when something changes or breaks, plus the starter PDF with the full 10 jobs to try first, tracker, and checklists.</li>
 </ul>
 <form action="https://buttondown.com/api/emails/embed-subscribe/museplaybooks" method="post"><label class="small" for="bd-email">Email address</label><input type="email" id="bd-email" name="email" placeholder="you@example.com" required><button type="submit">Send me the starter PDF</button></form>
 <p class="small">Free, 2 minutes a week, no spam, unsubscribe anytime.</p></div>

@@ -97,6 +97,15 @@ nav.main a.da-nav-sub{background:var(--accent);color:var(--accent-ink);font-weig
  body{padding-bottom:76px}
 }
 </style>
+<style id="dec21-nav-fix">
+/* Dec 21 nav fix: effort lines and PAID badge stay inside the pill, one Subscribe on desktop, anchored sections clear the sticky nav. */
+.avatar-effort{left:3px!important}
+.avatar-paid{bottom:2px!important}
+@media(min-width:861px){nav.main a.da-nav-sub{display:none!important}}
+section[id],main.view,h2[id],h3[id]{scroll-margin-top:112px!important}
+.view{padding-top:36px}
+@media(max-width:860px){section[id],main.view,h2[id],h3[id]{scroll-margin-top:150px!important}.view{padding-top:40px}}
+</style>
 </head>
 <body>
 <style>
