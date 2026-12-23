@@ -56,8 +56,8 @@
     return '<form action="' + FORM_ACTION + '" method="post">'
       + '<label for="' + fid + '">Email</label>'
       + '<input type="email" id="' + fid + '" name="email" placeholder="you@example.com" required>'
-      + '<button type="submit">Send me the starter PDF</button></form>'
-      + '<p class="mp-small">Free, 2 minutes a week, no spam, unsubscribe anytime.</p>';
+      + '<button type="submit">Send me Your First Muse Money Job</button></form>'
+      + '<p class="mp-small">Free, 2 minutes a week, no spam, unsubscribe anytime. Confirm in your inbox, then the welcome email carries Your First Muse Money Job.</p>';
   }
   function attachRedirect(form) {
     form.addEventListener('submit', function () {
@@ -70,10 +70,10 @@
     markShown();
     var ov = document.createElement('div');
     ov.className = 'mp-overlay';
-    ov.innerHTML = '<div class="mp-modal" role="dialog" aria-label="Get the starter PDF">'
+    ov.innerHTML = '<div class="mp-modal" role="dialog" aria-label="Get Your First Muse Money Job">'
       + '<button class="mp-close" type="button" aria-label="Close">x</button>'
-      + '<h3>Before you go, grab the starter PDF</h3>'
-      + '<p>10 jobs to try first, with prompts, steps, and a check at the end. Join the free weekly letter and get the PDF as a gift.</p>'
+      + '<h3>Before you go, grab Your First Muse Money Job</h3>'
+      + '<p>Pick one of 10 Muse jobs, run it, track the result. Join the free weekly letter and get Your First Muse Money Job free.</p>'
       + formHtml('bd-email-exit')
       + '<button class="mp-dismiss" type="button">No thanks, I will keep browsing</button></div>';
     document.body.appendChild(ov);
@@ -89,8 +89,8 @@
     var bar = document.createElement('div');
     bar.className = 'mp-slidein';
     bar.innerHTML = '<div class="mp-slidein-in"><button class="mp-close" type="button" aria-label="Close">x</button>'
-      + '<div class="mp-slidein-text"><h3>Get the starter PDF: 10 jobs to try first</h3>'
-      + '<p>Join the free weekly letter and get the PDF as a gift.</p>'
+      + '<div class="mp-slidein-text"><h3>Get Your First Muse Money Job</h3>'
+      + '<p>Join the free weekly letter and get Your First Muse Money Job free.</p>'
       + formHtml('bd-email-slide')
       + '</div><img class="mp-character" src="/muse-waving.png" alt="Muse character waving"></div>';
     document.body.appendChild(bar);
